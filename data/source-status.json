@@ -1,33 +1,33 @@
 {
-  "generated_at": "2026-12-25T06:57:45.116Z",
+  "generated_at": "2026-12-25T14:35:17.825Z",
   "status": "ok",
   "overlap_hours": 6,
   "quorum": {
     "configured_min": 2,
-    "active_required": 1,
+    "active_required": 2,
     "provider_count": 4,
-    "provider_success": 1,
-    "agreement_avg_supporters": 1,
-    "dropped_by_quorum": 0
+    "provider_success": 2,
+    "agreement_avg_supporters": 1.943,
+    "dropped_by_quorum": 98
   },
   "providers": {
     "cosmos-rpc.publicnode.com": {
       "rpc_base": "https://cosmos-rpc.publicnode.com",
       "ok": true,
       "error": null,
-      "events": 1587
+      "events": 1625
     },
     "rpc.cosmos.directory": {
       "rpc_base": "https://rpc.cosmos.directory/cosmoshub",
       "ok": false,
-      "error": "node:internal/deps/undici/undici:14976\n      Error.captureStackTrace(err);\n            ^\nDOMException [AbortError]: This operation was aborted\n    at node:internal/deps/undici/undici:14976:13\n    at process.processTicksAndRejections (node:internal/process/task_queues:95:5)\n    at async fetchJson (file:///home/runner/work/atomprice/atomprice/scripts/fetch-delegation-feed.mjs:68:17)\n    at async fetchJsonFromRpcPath (file:///home/runner/work/atomprice/atomprice/scripts/fetch-delegation-feed.mjs:89:20)\n    at async fetchTxsByAction (file:///home/runner/work/atomprice/atomprice/scripts/fetch-delegation-feed.mjs:246:19)\n    at async main (file:///home/runner/work/atomprice/atomprice/scripts/fetch-delegation-feed.mjs:393:23)\n\nNode.js v20.20.2",
+      "error": "file:///home/runner/work/atomprice/atomprice/scripts/fetch-delegation-feed.mjs:74\n      throw new Error(`HTTP ${res.status} for ${url}${msg ? ` :: ${msg}` : \"\"}`);\n            ^\n\nError: HTTP 403 for https://rpc.cosmos.directory/cosmoshub/tx_search?query=%22message.action%3D%27%2Fcosmos.staking.v1beta1.MsgDelegate%27%22&prove=false&page=2&per_page=100&order_by=%22desc%22 :: <html>\r\n<head><title>403 Forbidden</title></head>\r\n<body>\r\n<center><h1>403 Forbidden</h1></center>\r\n<hr><center>nginx/1.18.0 (Ubuntu)</center>\r\n</body>\r\n</html>\r\n\n    at fetchJson (file:///home/runner/work/atomprice/atomprice/scripts/fetch-delegation-feed.mjs:74:13)\n    at process.processTicksAndRejections (node:internal/process/task_queues:95:5)\n    at async fetchJsonFromRpcPath (file:///home/runner/work/atomprice/atomprice/scripts/fetch-delegation-feed.mjs:89:20)\n    at async fetchTxsByAction (file:///home/runner/work/atomprice/atomprice/scripts/fetch-delegation-feed.mjs:246:19)\n    at async main (file:///home/runner/work/atomprice/atomprice/scripts/fetch-delegation-feed.mjs:393:23)\n\nNode.js v20.20.2",
       "events": 0
     },
     "rpc.silknodes.io": {
       "rpc_base": "https://rpc.silknodes.io/cosmos",
-      "ok": false,
-      "error": "node:internal/deps/undici/undici:14976\n      Error.captureStackTrace(err);\n            ^\nDOMException [AbortError]: This operation was aborted\n    at node:internal/deps/undici/undici:14976:13\n    at process.processTicksAndRejections (node:internal/process/task_queues:95:5)\n    at async fetchJson (file:///home/runner/work/atomprice/atomprice/scripts/fetch-delegation-feed.mjs:68:17)\n    at async fetchJsonFromRpcPath (file:///home/runner/work/atomprice/atomprice/scripts/fetch-delegation-feed.mjs:89:20)\n    at async fetchTxsByAction (file:///home/runner/work/atomprice/atomprice/scripts/fetch-delegation-feed.mjs:246:19)\n    at async main (file:///home/runner/work/atomprice/atomprice/scripts/fetch-delegation-feed.mjs:393:23)\n\nNode.js v20.20.2",
-      "events": 0
+      "ok": true,
+      "error": null,
+      "events": 1689
     },
     "cosmos.drpc.org": {
       "rpc_base": "https://cosmos.drpc.org",
@@ -37,8 +37,8 @@
     }
   },
   "ledger": {
-    "appended": 250,
-    "skipped_existing": 1336,
+    "appended": 447,
+    "skipped_existing": 1161,
     "partitions_touched": 1
   }
 }
